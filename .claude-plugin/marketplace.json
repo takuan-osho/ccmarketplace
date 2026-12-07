@@ -105,6 +105,15 @@
         "name": "SHIMIZU Taku"
       },
       "source": "./plugins/plamo-bridge"
+    },
+    {
+      "name": "agy-text",
+      "description": "Restructure a given text into readable Japanese, logical structure first, with Gemini through agy (Google Antigravity CLI)",
+      "version": "0.1.0",
+      "author": {
+        "name": "SHIMIZU Taku"
+      },
+      "source": "./plugins/agy-text"
     }
   ]
 }
