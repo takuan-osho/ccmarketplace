@@ -47,6 +47,7 @@ Then browse and install plugins:
 |--------|-------------|
 | [japanese-tech-writing](plugins/japanese-tech-writing/) | Japanese technical writing norms for technical documents and articles |
 | [cognitive-rhythm-writing](plugins/cognitive-rhythm-writing/) | Cognitive rhythm and pacing for Japanese expository writing (use with japanese-tech-writing) |
+| [agy-text](plugins/agy-text/) | Restructure a given text into readable Japanese with Gemini through agy (Antigravity CLI) |
 
 ### Translation
 
